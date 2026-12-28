@@ -44,30 +44,50 @@ Website: https://exotechhub.com/
 ## 💻 Tech Stack (Core)
 
 Languages:
-- C
-- C++
 - PHP
 - Python
+- Java
 - JavaScript
+- C
+- C++
 
-Backend:
+Backend & Frameworks:
+- Laravel
 - Node.js
 - Express
-- Laravel
+- Spring Boot (if applicable)
 
 Frontend:
-- HTML
-- CSS
+- HTML5
+- CSS3
 - Bootstrap
+- Tailwind CSS
 
 Databases:
 - MySQL
+- MariaDB
 - SQLite
+- Microsoft SQL Server
+- SQL
+
+Cloud & Platforms:
+- Microsoft Azure
+- Amazon Web Services (AWS)
+- Google Cloud Platform (GCP)
+
+AI & Automation:
+- Artificial Intelligence (AI)
+- Generative AI
+- AI-powered development tools
+- Process automation
+- API integration
 
 Tools & Systems:
 - Linux
-- Git
-- Docker (basic)
+- Git & GitHub
+- Docker
+- REST APIs
+- Web Hosting & Deployment
 
 ---
 
