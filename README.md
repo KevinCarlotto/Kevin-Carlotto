@@ -55,7 +55,6 @@ Backend & Frameworks:
 - Laravel
 - Node.js
 - Express
-- Spring Boot (if applicable)
 
 Frontend:
 - HTML5
