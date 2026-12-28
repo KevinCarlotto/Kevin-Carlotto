@@ -1,14 +1,14 @@
-# 💫 About Me
+# About Me
 
 👋 Hi, I'm Kevin Carlotto.
 
-I am a Systems Engineer and Software Developer focused on building scalable systems, web platforms, and automation tools.
+I am a Systems Engineer and Software Developer with 10+ years of experience building scalable systems, web platforms, and automation tools.
 
-My background combines software engineering with experience in electronics, mechanics, and applied problem-solving, which allows me to approach development from both a logical and practical engineering perspective.
+My background combines software engineering with experience in electronics, mechanics, and applied problem-solving, allowing me to approach development from both a logical and practical engineering perspective.
 
-Currently, I work on real-world systems for web platforms and internal business tools, while also developing my own ecosystem: ExoTechHub, focused on software, automation, and applied technology projects.
+I develop web platforms, backend systems, and internal business tools, while also building my own technology ecosystem: ExoTechHub, focused on software, automation, and applied technology projects.
 
-I prefer building clean, efficient, and maintainable systems over overcomplicated solutions.
+I prefer building clean, efficient, and maintainable systems over unnecessary complexity.
 
 ---
 
@@ -16,8 +16,9 @@ I prefer building clean, efficient, and maintainable systems over overcomplicate
 
 - Backend systems & APIs
 - Web platform development
+- Software architecture & system design
+- Systems integration
 - Automation & internal tools
-- System architecture & structure
 - Performance and scalability
 
 ---
@@ -28,6 +29,7 @@ I prefer building clean, efficient, and maintainable systems over overcomplicate
 - Internal tools and automation
 - ExoTechHub ecosystem development
 - System architecture and optimization
+- Applied technology projects
 
 ---
 
